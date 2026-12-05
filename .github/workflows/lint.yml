@@ -3,7 +3,7 @@ name: Auto Linter
 on:
   push:
     #will check everytime any .py file gets pushed
-    paths: ".py"
+    paths: "*.py"
 jobs:
   code:
     runs-on: ubuntu-latest
