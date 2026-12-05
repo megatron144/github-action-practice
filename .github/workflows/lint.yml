@@ -5,7 +5,7 @@ on:
     #will check everytime any .py file gets pushed
     paths: "*.py"
 jobs:
-  code:
+  code-linter:
     runs-on: ubuntu-latest
     steps:
       - name: Check/Clone the code
@@ -14,3 +14,5 @@ jobs:
         #this step will install the linting tool
       - name: Install Linter
         run: pip install ruff
+      - name: Check the files for linting
+        run: ruff check .
