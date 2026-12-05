@@ -1,4 +1,4 @@
-# Change to see if linter triggers
+# Changed this file to check if linter triggers
 num = int(input("Enter a number: "))
 
 # initialize sum
